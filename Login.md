@@ -24,9 +24,9 @@ _{function}      (mandatory)_ **handleLogin**:        get's called when the user
 
 _{value:string}  (optional)_  **buttonText**:         text of the register button
 
-_{value:string}  (optional)_  **textFieldClass**:     class name of the text-input fields
+_{value:string}  (optional)_  **firstLabel**:         text of the label of the first input-field
 
-_{value:string}  (optional)_  **buttonClass**:        class name of the login-button
+_{value:string}  (optional)_  **secondLabel**:        text of the label of the second input-field
 
 _{value:string}  (optional)_  **firstPlaceholder**:   placeholder of the first input-field
 
